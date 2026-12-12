@@ -1,2 +1,2 @@
 # Singer & Beko DQM Quick Script Finder · Sadi
-Singer &amp; Beko Model Finder
+Singer &amp; Beko DQM SADI
